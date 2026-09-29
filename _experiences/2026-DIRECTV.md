@@ -3,7 +3,7 @@ layout: experience
 title: DIRECTV
 description: Analytics & Insights Intern
 technologies: [Python, SQL, Snowflake, Looker, Geo-Spacial Data analysis, Optimization, Powerpoint]
-image: /assets/images/
+image: /assets/images/Directv.jpg
 ---
 
 During the summer of 2026, I worked as an Analytics & Insights Intern with DIRECTV Ad Sales, where my primary project focused on a proprietary analytics framework designed to support local targeting and segmentation capabilities. The work was tied to meaningful business impact: creating the potential for enterprise-wide cost savings, future revenue opportunities, and stronger client and partner relationships. Rather than focusing only on technical execution, the project required connecting analytical decisions to broader business value, including how more transparent and flexible planning inputs could support advertising strategy at scale.
